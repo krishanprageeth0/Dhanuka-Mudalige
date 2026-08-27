@@ -87,12 +87,12 @@ const ContactFooter = () => {
                 TIKTOK
               </span>
               <a
-                href="https://tiktok.com/@dhanuka_official"
+                href="https://tiktok.com/@dhanuka_mudalige"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[11px] font-sans font-medium text-[#080806] hover:text-champagne transition-colors mt-2 cursor-none hover-link"
               >
-                @dhanuka_official
+                @dhanuka_mudalige
               </a>
             </div>
 
